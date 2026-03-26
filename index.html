@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>استعلام</title>
+<style>
+body {
+  font-family: sans-serif;
+  background: #f2f2f2;
+  direction: rtl;
+}
+.card {
+  width: 400px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+.green {
+  background: #d4edda;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h2 style="text-align:center">استعلام</h2>
+
+<div class="green">این اطلاعات معتبر است</div>
+
+<div class="row"><span>نام:</span><span id="name"></span></div>
+<div class="row"><span>نام خانوادگی:</span><span id="family"></span></div>
+<div class="row"><span>پاسپورت:</span><span id="passport"></span></div>
+<div class="row"><span>ملت:</span><span id="nation"></span></div>
+<div class="row"><span>حق کارگری:</span><span id="work"></span></div>
+
+</div>
+
+<script>
+const p = new URLSearchParams(window.location.search);
+
+document.getElementById("name").innerText = p.get("name");
+document.getElementById("family").innerText = p.get("family");
+document.getElementById("passport").innerText = p.get("passport");
+document.getElementById("nation").innerText = p.get("nation");
+document.getElementById("work").innerText = p.get("work");
+</script>
+
+</body>
+</html>
